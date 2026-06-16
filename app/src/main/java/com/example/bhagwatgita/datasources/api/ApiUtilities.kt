@@ -10,7 +10,7 @@ object ApiUtilities {
 
     private val headers = mapOf(
         "Accept" to "application/json",
-        "x-rapidapi-key" to "YOUR API KEY",
+        "x-rapidapi-key" to "47866f8111msh2aee5de25d566a1p1dbb5ajsn6eabaad91d61",
         "x-rapidapi-host" to "bhagavad-gita3.p.rapidapi.com"
     )
 
